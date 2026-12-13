@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pimforce.hcitech.org/sitemap.xml
